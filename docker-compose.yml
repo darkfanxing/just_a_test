@@ -1,0 +1,10 @@
+services:
+  nicegui:
+    image: zauberzeug/nicegui:latest  # 官方 NiceGUI Docker 映像
+    container_name: nicegui_app
+    ports:
+      - "8090:8080"  # 外部訪問端口
+    volumes:
+      - ./app:/app  # 將本機程式碼掛載進容器
+    command: ["python3", "app main.py"]  # 啟動你的 NiceGUI 主程式
+    restart: unless-stopped

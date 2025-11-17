@@ -1,0 +1,19 @@
+[project]
+name = "intraday-quote-reviewer"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+requires-python = ">=3.10"
+dependencies = [
+    "clickhouse-driver>=0.2.10",
+    "matplotlib>=3.10.7",
+    "mplcursors>=0.7",
+    "nicegui>=3.2.0",
+    "pandas>=2.3.3",
+    "pyarrow>=22.0.0",
+    "pywin32>=311",
+    "pyyaml>=6.0.3",
+    "redis>=7.0.1",
+    "requests>=2.32.5",
+    "seaborn>=0.13.2",
+]
